@@ -1,0 +1,9 @@
+{
+    "name": "TeensyConnect",
+    "version": "1.0.1",
+    "description": "MTP for Teensy 4.1",
+    "authors": [{"name": "bdatsko", "email": "bdatsko@umich.edu"}],
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": "teensy"
+}
